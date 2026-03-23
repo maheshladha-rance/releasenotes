@@ -1,0 +1,111 @@
+body{
+    background-color: #ffc65b;
+    
+}
+
+img{
+    margin: 0px;
+    max-width: 100%;
+    display: block;
+    /* font-weight: 700; */
+    /* font-size: clamp(60px,20vh,200px); */
+    /* word-wrap: break-word; */
+    /* text-align: center; */
+}
+
+@media (max-width: 786px){
+    h1{
+        font-size: 100px;
+    }
+    h2{
+        margin-right: 0px;
+        font-size: 23px;
+    }
+}
+
+h2{
+    display: inline-block;
+    margin-left: 25px;
+    margin-right: 5px;
+}
+
+.name-div{
+    height: 200px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.dropdown-button{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.updaterSet{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+}
+
+.updaterItems{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 10px solid black;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    font-size: 50px;
+    font-weight: 900;
+    background-color: #FCF9EA;
+    border-color: #3A8B95;
+    color: #280A3E;
+}
+
+.modal-title{
+    font-size: 60px !important;
+}
+
+.modal-content{
+    background-color: #F8E1B7 !important;
+}
+
+p{
+    font-weight: 800;
+    margin: 0 !important;
+    font-size: 20px;
+}
+
+.modal-footer{
+    justify-content: center !important;
+    background-color: #CBA35B;
+}
+
+.footer-buttons {
+    background-color: #3C2A21 !important; /* Use !important if Bootstrap defaults win */
+    width: 400px !important;
+    height: 100px !important;
+    font-size: 50px;
+    border: 4px solid #DBCEA5 !important;
+    color: #DBCEA5;
+    font-weight: 500;
+}
+
+.footer-buttons:hover{
+    background-color: #8A7650 !important;
+    /* width: 450px !important; */
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+.modal-header{
+    border-bottom: 2px dashed #3D3D3D;
+}
+
+hr{
+    height: 5px !important;
+    background-color: black; /* Sets the color */
+    border: none;     
+}

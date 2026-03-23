@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RanceLab Release Notes</title> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+    <script src="https://kit.fontawesome.com/dd98c4c142.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="name-div">
+      <img src="./images/RanceLab Logo.png" alt="">
+    </div>
+    <h2>WELCOMES YOU TO ITS RELEASE NOTES</h2>
+    <i class="fa-solid fa-file-pen fa-2x"></i>
+    <hr>
+<div class="updaterSet" type="button">
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop1">3.331</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop2">3.332</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop3">3.333</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop4">3.335</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop5">3.336</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop6">3.337</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop7">3.338</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop8">3.341</div>
+  <div class="updaterItems" data-bs-toggle="modal" data-bs-target="#staticBackdrop9">3.342</div>
+</div>
+
+<!-- Label 1 | 3.331 -->
+<div class="modal fade" id="staticBackdrop1" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.331</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>We will not allow login to RanceLab at HO if the outbox data of a particular location is older than 7 days.</p>
+        <ul>
+          <li>If the outbox data is not synced for more than 7 days, the following behaviour will apply while logging in at HO:</li>
+          <li>For Administrator Users
+Message: The location &lt;location&gt; appears to be offline because we have been unable to sync data since <date>. Press Resolve to mark the location for further Login.
+		<br><strong>Buttons Added: Skip | Resolve</strong></li>
+    <li>For Non-Administrator Users
+<br><strong>Message: The location &lt;location&gt; appears to be offline because we have been unable to sync data since <date>. Please contact your administrator. 
+Button: OK</strong></li>
+        </ul>    
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Added a From Location column in Indent Selection under Stock Transfer for easier location identification.</p>
+      </div>
+      <hr>
+      <p class="modal-body">Restrict warehouse option added in stock journal option, which works similarly to sales.</p>
+      <hr>
+      <p class="modal-body"> Previously, RanceLabStub could be started on any system (server or node), which caused disconnection issues when the stub was started on a different system than the main server. This has now been fixed. RanceLabStub will start only on the main server.</p>
+      <hr>
+      <p class="modal-body">We will not allow changing the Unit under Price List when the “Stock Transfer” type is selected.</p>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1MZgL2_FcPajCVyZYdxawAZoS8yrH9uap/view" target="_blank">Download Exe</a></button>
+      </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Label 2 | 3.332 -->
+<div class="modal fade" id="staticBackdrop2" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.332</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>We solved the feedback QR code URL coming incomplete in Windows Bill Print.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>We can compare the <strong>actual received quantity</strong> with the required quantity mentioned at the Stock Transfer Challan from the change status at the main menu.
+It automatically creates an excess/shortage entry in the Stock Journal based on the quantity received less/extra for Items.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/12SeGqbI-jCpN7hC3nrp-JZ4-Fo6XKYzI/view" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Label 3 | 3.333 -->
+<div class="modal fade" id="staticBackdrop3" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.333</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Enhancement of menu synchronisation with UrbanPiper for seamless Zomato and Swiggy integration.</p>
+        <ul>
+          <li>The variant weight can now be configured in RanceLab.</li>
+          <li>Food Type has been added at the variant level.</li>
+          <li>Added a new Food Type – Eggetarian</li>
+          <li>Packaging charges can now be configured in RanceLab.</li>
+          <li>You can set an item’s image URL in RanceLab.</li>
+          <li>Tax configuration is now available in RanceLab.</li>
+          <li>Categories can now be displayed based on configured time slots</li>
+          <li>A new Variant Master has been added. You can configure an item's weight and rate at the master. After creating the variant master, the respective variants can be added to the Product Master. The Variant configuration in UrbanPiper is no longer required, as it will now be managed entirely in RanceLab.</li>
+        </ul>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p> Previously, the Tax Change button in Touch POS updated tax for all items. Users can now update tax for selected items or all items, similar to Scan POS.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p> Previously, the column headers were changing while loading mapping during Sales Order and Accounting Voucher imports. This issue has been resolved in the current release.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1gEdWXE5sKYEoM_5FVFHs0TK64QH3xAFP/view?usp=sharing" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Label 4 | 3.335 -->
+<div class="modal fade" id="staticBackdrop4" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.335</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>The <strong>modifier quantity</strong> was not updating based on the <strong>item quantity</strong> and was always set to <strong>1</strong> . This has been fixed, and the modifier quantity will now be set according to the item quantity.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1Ctx_rFYF4C5Mgzz9WicFan6VvN9cWc58/view?usp=sharing" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Label 5 | 3.336 -->
+<div class="modal fade" id="staticBackdrop5" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.336</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Changes made in KIOSK</p>
+        <ul>
+          <li>Same item, multiple customisation options added.</li>
+        </ul>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Changes made in the HD app</p>
+        <ul>
+          <li>Same item, multiple customisation options added.</li>
+          <li>Several bugs were fixed.
+            <li>Modifiers & Forced questions now working together.</li>
+            <li>The filter option is working correctly. Release 3.331</li>
+            <li>Restaurant notes are getting printed correctly.</li>
+            <li>Order-related issue resolved.</li>
+            <li>E-Bill issue resolved.</li>
+          </li>
+        </ul>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Previously, FR was generating the GSTR1 JSON with "version": "GST3.2.2"; it will generate "GST3.2.3" as per the latest release by the GST department.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>The MRP field has been added to the price list printing.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>We resolved the error that appeared after creating a purchase order from the stock replenishment report.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>We resolved an error that occurred while changing the single-item tax in the sales invoice touch POS.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>e resolved an issue where the supplier name failed to update after copying a purchase transaction and saving it.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1l9Mrl_LVXSFowNVy9CphHi2a0kJm8B3g/view?usp=sharing" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Label 6 | 3.337 -->
+<div class="modal fade" id="staticBackdrop6" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.337</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Resolution provided for the inability to send multiple GV codes via SMS.</p>
+      <hr>
+      <div class="modal-body">
+        <p>In the day-end sale report (Alt + F6 - MOP Summary), the void item has been removed.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Round off to be applied for payroll transactions as purchase & sales (Option added in E>T>P and then Alt+O)</p>
+        <ul>
+          <li>Higher</li>
+          <li>Lower</li>
+          <li>Standard</li>
+          <li>No</li>
+        </ul>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>An error that appeared during the export of link settings has been resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Some changes were made for the new apps.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/19uxVio4LJXNYJd3rrDyuW5Z43ky_B_AO/view?usp=sharing" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- Label 7 | 3.338 -->
+<div class="modal fade" id="staticBackdrop7" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.338</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>We had resolved an error that occurred when exporting and importing link settings in FR.</p>
+      <hr>
+      <div class="modal-body">
+        <p>We had also resolved an issue where IGST was not being calculated correctly after loading the template in the sale invoice scan pos.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1AK7w8wF2AbuYs1Di2KSSN48_kVBHUfOZ/view?usp=drive_link" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+
+<!-- Label 8 | 3.341 -->
+<div class="modal fade" id="staticBackdrop8" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.341</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Barcoding - Packaging Stickers Fields added</p>
+        <ul>
+          <li>We have added a packaging-sticker field to replace the previously defined user-defined fields.</li>
+        </ul>
+      <hr>
+      <div class="modal-body">
+        <p>Prepaid balances are now included in Windows Bill Print</p>
+        <ul>
+          <li>The bill print window now includes a column for prepaid balance</li>
+        </ul>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>SMS/WhatsApp image attachments changed from PNG to JPEG</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>We have fixed the issue where the ‘Total’ field was showing incorrectly in the Add-On List report when tax was inclusive</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>An error message was coming while uploading the Non-IRN e-Way Bill from the Clear Tax Portal. > All resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>While opening the stock statement, an error appeared after setting the last rate and sale price in Alt+O > All. Resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>While generating GSTR-1 JSON, the FP value was incorrectly taking the next month when Day End was active and the default Day Start time was after 12:01 AM — All resolved</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>PMS data syncing between HO & Branch has now been resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1yWEgEoLTgHNlFn8Zfm4AW9WocQoPorBz/view?usp=sharing" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+<!-- Label 9 | 3.342 -->
+<div class="modal fade" id="staticBackdrop9" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel"><i class="fa-regular fa-file-lines fa-2x"></i>Release 3.342</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>The default card type for new customers was not working on the HD customer screen, and this has been resolved in this release. Now, you can set the required default card type in the customer master, and it will show in the HD screen default card type.</p>
+      <hr>
+      <div class="modal-body">
+        <p>In the production planning report, the production quantity was not accepting decimal values; this has been resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>An excess entry in the stock journal prevented the quantity from exceeding the stock quantity; this has been resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>The Cost Price and Amount fields were required in the Recipe print preview and have now been added.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Requirement to implement 'mpesa' transaction for Prepaid Fill/Refill, Membership Fees and Development Fees using API</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>A round-off option for the selective MOP has been added.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Conversion of a product from bulk to loose should not be reflected in the NC KOT report: We are checking the new Entries only</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Issue with printing the sale order: If Auto Print After save = Ask, the message pops up twice; this has been resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>An error is coming while doing auto conversion in the purchase return: Resolved</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>Issue in purchase return entry accounting ledger & the sale return entry accounting ledger: Resolved.</p>
+      </div>
+      <hr>
+      <div class="modal-body">
+        <p>An error occurred while trying to upload a Non-IRN e-way bill to clear tax: Resolved.</p>
+      </div>  
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary footer-buttons" data-bs-dismiss="modal">Done Reading</button>
+        <button type="button" class="btn btn-primary footer-buttons"><a href="https://drive.google.com/file/d/1MmIFVN4Nhwx8tAQamfKMo8BNlfqik1lP/view?usp=sharing" target="_blank">Download Exe</a></button>
+      </div>
+    </div>
+  </div>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
